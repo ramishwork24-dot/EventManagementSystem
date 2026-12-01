@@ -104,3 +104,43 @@ with transaction.atomic():
 - **Markup & Templating:** HTML5, Django Template Language (DTL)
 - **Styling:** Custom vanilla CSS (responsive layouts, `clip-path`, and pseudo-elements for ticket-stub and stamp-inspired visuals)
 - **Design Direction:** "Tactile Editorial" aesthetic centered on blue color palettes (`#2563eb` accents and gradients), structured ticket receipts, and clear typographic hierarchy
+
+## Key Features & User Flows
+
+### Attendee Workflows
+- **Upcoming Event Discovery:** Browse paginated upcoming events sorted chronologically by start time with custom event banners, venue details, and schedules.
+- **Event Details & Multi-Tier Checkout:** Inspect event specifics and select quantities across multiple ticket tiers in a single booking flow with real-time stock and capacity validation.
+- **Booking Receipts & History:** View an itemized booking confirmation receipt immediately after checkout and track past and current reservations—including approval statuses (`Pending`, `Confirmed`, `Cancelled`)—in booking history.
+
+### Organizer Workflows
+- **Event Creation & Editing:** Publish new events with optional banner uploads and inline ticket tiers, or update existing events while protecting already-sold ticket counts (`EventUpdateView` restricts edits to the event owner).
+- **Organizer Dashboard & Booking Moderation:** Manage owned events and review incoming bookings, approving reservations or cancelling them with automatic ticket inventory restoration (`BookingApproveView` and `BookingCancelView` restrict actions to the event organizer).
+
+### Authentication & Account Access
+- **Sign Up, Login & Logout:** Supports new user registration (`SignUpView`), session sign-in (`UserLoginView`), and sign-out (`UserLogoutView`), with `LoginRequiredMixin` protecting event creation/editing, checkout, receipts, booking history, and dashboard actions.
+
+## Project Structure
+
+```text
+EventHub/
+├── event/
+│   ├── migrations/
+|   ├── tests/
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
+│   ├── models.py
+│   ├── urls.py
+│   └── views.py
+├── event_engine/
+├── static/
+├── media/
+├── screenshots/
+├── templates/
+│   ├── accounts/
+|   ├── event/
+│   └── base.html
+├── manage.py
+└── README.md
+```
+
