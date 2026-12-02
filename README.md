@@ -135,7 +135,7 @@ EventHub/
 ├── event_engine/
 ├── static/
 ├── media/
-├── screenshots/
+├── Screenshots/
 ├── templates/
 │   ├── accounts/
 |   ├── event/
@@ -144,3 +144,38 @@ EventHub/
 └── README.md
 ```
 
+## Getting Started & Local Installation
+
+1. **Clone the repository and enter the project directory**
+   ```bash
+   git clone <your-repo-url>
+   cd <your-project-folder>
+   ```
+2. **Create and activate a virtual environment**
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate
+   ```
+3. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. **Apply database migrations**
+   ```bash
+   python manage.py migrate
+   ```
+5. **Run the development server**
+   ```bash
+   python manage.py runserver
+   ```
+## Development & AI Collaboration
+In the interest of transparency, **Google Gemini** was used as a development assistant during the creation of this project. All system architecture, database schema design, backend logic (`models.py`, `views.py`, `forms.py`, `urls.py`), and frontend template integration were written and implemented by me, while Gemini assisted with:
+- Reviewing edge cases around concurrency control (select_for_update), atomic transactions, and inventory validation
+- Troubleshooting CSS layout techniques (clip-path and pseudo-element styling) and responsive refinements
+- Generating placeholder graphic assets (such as sample event banners and corner accents) and structuring project documentation
+This was my first project and I learned a lot of things in a short time by using Gemini. However, It is only fair and honest to disclose that AI was used in the development of this software.
+
+## Screenshots
+![Homepage](Screenshots/HomePage.png)
+![Booking Confirmation](Screenshots/showcase1.png)
+![Details Page](Screenshots/showcase2.png)
