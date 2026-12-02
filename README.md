@@ -148,8 +148,8 @@ EventHub/
 
 1. **Clone the repository and enter the project directory**
    ```bash
-   git clone <your-repo-url>
-   cd <your-project-folder>
+   git clone git@github.com:ramishwork24-dot/EventManagementSystem.git
+   cd EventHub
    ```
 2. **Create and activate a virtual environment**
    ```bash
@@ -173,7 +173,7 @@ In the interest of transparency, **Google Gemini** was used as a development ass
 - Reviewing edge cases around concurrency control (select_for_update), atomic transactions, and inventory validation
 - Troubleshooting CSS layout techniques (clip-path and pseudo-element styling) and responsive refinements
 - Generating placeholder graphic assets (such as sample event banners and corner accents) and structuring project documentation
-This was my first project and I learned a lot of things in a short time by using Gemini. However, It is only fair and honest to disclose that AI was used in the development of this software.
+This was my first project and I learned a lot of things in a short time by using Gemini. However, it is only fair and honest to disclose that AI was used in the development of this software.
 
 ## Screenshots
 ![Homepage](Screenshots/HomePage.png)
